@@ -10,7 +10,7 @@ public class ThrowEx {
         int amt = sc.nextInt();
         try{
             if(amt>bal){
-                throw new Exception("insufficient balance");
+                throw new Exception("nee dagara dabbulu levu");
             }else{
             bal = bal-amt;
             System.out.println("remaining bal:"+bal);

@@ -18,5 +18,6 @@ public class Demo1 {
             System.out.println("always executed ");
         }
         System.out.println("remaining 1000 lines of code");
+        sc.close();
     }
 }

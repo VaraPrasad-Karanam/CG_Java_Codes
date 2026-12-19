@@ -10,10 +10,11 @@ public class ExceptionDemo {
             System.out.println(s.length());
         }catch(Exception e){
             System.out.println(e.getMessage());
-            e.printStackTrace();
+            e.printStackTrace(); 
         }finally{
             System.out.println("i am inevitable");
         }
         System.out.println("hiii");
     }
 }
+
