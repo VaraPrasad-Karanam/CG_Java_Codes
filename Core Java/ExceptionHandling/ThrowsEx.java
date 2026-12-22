@@ -10,7 +10,7 @@ public class ThrowsEx {
 
     static void demo() throws Exception {
         FileReader f = new FileReader("abc.txt");
-        //throw new Exception("Custom Exception");
+        throw new Exception("Custom Exception");
     }
 
     public static void main(String[] args) {
